@@ -1,6 +1,6 @@
 cask "nimbus" do
-  version "0.0.24-alpha"
-  sha256 "806fee966c861e83f846300a0f782a07364d21b53837b43116291d09f6c8a4d1"
+  version "0.0.25-alpha"
+  sha256 "678813ae622a9c85651a76b17060a375e7bc9fee8da4b8ce1f969cf8de01cc39"
 
   url "https://github.com/syllogismos/nimbus/releases/download/v#{version}/Nimbus-#{version}-mac-arm64.dmg"
   name "Nimbus"
